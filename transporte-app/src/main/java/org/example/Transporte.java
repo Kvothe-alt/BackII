@@ -17,7 +17,7 @@ public class Transporte {
 
     private int obtenerToneladasPorVehiculo() {
         if (tipoVehiculo.equals("camion")) return 10;
-        if (tipoVehiculo.equals("turbo")) return 5;
+        if (tipoVehiculo.equals("turbo")) return 6;
         if (tipoVehiculo.equals("doble_troque")) return 20;
         if (tipoVehiculo.equals("mula")) return 30;
         return 0;
